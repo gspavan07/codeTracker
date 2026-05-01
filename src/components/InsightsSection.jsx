@@ -20,12 +20,6 @@ export default function InsightsSection() {
         <div className="md:col-span-2 bg-white border border-gray-200 p-8 hover:border-primary-container transition-colors group">
           <div className="flex justify-between items-start mb-12">
             <TrendingUp size={36} className="text-primary" />
-            <div className="text-right">
-              <p className="font-label-mono text-xs uppercase text-gray-500">
-                Live Metric
-              </p>
-              <p className="font-h3 text-h3 text-primary">+28%</p>
-            </div>
           </div>
           <h3 className="font-h3 text-h3 mb-4">
             Algorithmic Proficiency Tracking
@@ -42,8 +36,8 @@ export default function InsightsSection() {
           <Shield size={36} className="text-primary-container mb-12" />
           <h3 className="font-h3 text-h3 mb-4 text-white">Integrity Shield</h3>
           <p className="text-gray-400">
-            Advanced plagiarism detection across GitHub commits and platform
-            solutions ensures the rankings are earned, not copied.
+            Student platfrom connection are verified with verification tokens,
+            ensuring all data is authentic and tamper-proof.
           </p>
           <div className="mt-12 w-full h-1 bg-gray-800 relative overflow-hidden">
             <div className="absolute inset-0 bg-primary-container w-2/3" />
@@ -78,8 +72,7 @@ export default function InsightsSection() {
               Ready to modernize your campus hiring?
             </h3>
             <p className="text-black font-medium mb-6">
-              Join 50+ elite engineering universities using CodeTracker to drive
-              high-value placements.
+              Join CodeTracker to drive high-value placements.
             </p>
             <button className="bg-black text-white px-8 py-3 font-bold font-label-mono uppercase hover:opacity-90 transition-opacity">
               Request Institution Audit

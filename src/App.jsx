@@ -5,6 +5,7 @@ import TrustBar from "./components/TrustBar";
 import SolutionSection from "./components/SolutionSection";
 import LeaderboardSection from "./components/LeaderboardSection";
 import InsightsSection from "./components/InsightsSection";
+import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfService from "./pages/TermsOfService";
@@ -18,6 +19,7 @@ function LandingPage() {
       <SolutionSection />
       <LeaderboardSection />
       <InsightsSection />
+      <ContactSection />
       <Footer />
     </div>
   );

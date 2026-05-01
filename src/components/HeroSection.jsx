@@ -24,7 +24,8 @@ function ActivityHeatmap() {
     () =>
       Array.from({ length: 84 }, (_, i) => ({
         id: i,
-        shade: HEATMAP_SHADES[Math.floor(Math.random() * HEATMAP_SHADES.length)],
+        shade:
+          HEATMAP_SHADES[Math.floor(Math.random() * HEATMAP_SHADES.length)],
       })),
     [],
   );
@@ -53,28 +54,81 @@ function ActivityHeatmap() {
 
 // ─── Platform Row ────────────────────────────────────────────────────────────
 const PLATFORMS = [
-  { label: "GitHub",      value: "142 repos", sub: "4.2k commits",   color: "text-gray-800",          barW: "w-[92%]",  barColor: "bg-gray-800"          },
-  { label: "LeetCode",    value: "840 solved", sub: "Top 3.1%",       color: "text-tertiary-container", barW: "w-[88%]",  barColor: "bg-tertiary-container" },
-  { label: "HackerRank",  value: "6★",         sub: "Problem Solving", color: "text-emerald-600",       barW: "w-[82%]",  barColor: "bg-emerald-600"        },
-  { label: "GFG",         value: "620 score",  sub: "Institute Rank 1", color: "text-green-700",        barW: "w-[78%]",  barColor: "bg-green-700"          },
-  { label: "CodeChef",    value: "1847 rating", sub: "4★ Div 2",      color: "text-amber-500",          barW: "w-[74%]",  barColor: "bg-amber-400"          },
+  {
+    label: "GitHub",
+    value: "142 repos",
+    sub: "4.2k commits",
+    color: "text-gray-800",
+    barW: "w-[92%]",
+    barColor: "bg-gray-800",
+  },
+  {
+    label: "LeetCode",
+    value: "840 solved",
+    sub: "Top 3.1%",
+    color: "text-tertiary-container",
+    barW: "w-[88%]",
+    barColor: "bg-tertiary-container",
+  },
+  {
+    label: "HackerRank",
+    value: "6★",
+    sub: "Problem Solving",
+    color: "text-emerald-600",
+    barW: "w-[82%]",
+    barColor: "bg-emerald-600",
+  },
+  {
+    label: "GFG",
+    value: "620 score",
+    sub: "Institute Rank 1",
+    color: "text-green-700",
+    barW: "w-[78%]",
+    barColor: "bg-green-700",
+  },
+  {
+    label: "CodeChef",
+    value: "1847 rating",
+    sub: "4★ Div 2",
+    color: "text-amber-500",
+    barW: "w-[74%]",
+    barColor: "bg-amber-400",
+  },
 ];
 
 // ─── Tech Stack Tags ─────────────────────────────────────────────────────────
 const STACKS = [
-  { label: "Rust",    bg: "bg-orange-50 text-orange-700 border-orange-200" },
-  { label: "Go",      bg: "bg-cyan-50 text-cyan-700 border-cyan-200"       },
-  { label: "Python",  bg: "bg-blue-50 text-blue-700 border-blue-200"       },
-  { label: "C++",     bg: "bg-purple-50 text-purple-700 border-purple-200" },
-  { label: "React",   bg: "bg-sky-50 text-sky-700 border-sky-200"          },
-  { label: "Docker",  bg: "bg-gray-100 text-gray-600 border-gray-200"      },
+  { label: "Rust", bg: "bg-orange-50 text-orange-700 border-orange-200" },
+  { label: "Go", bg: "bg-cyan-50 text-cyan-700 border-cyan-200" },
+  { label: "Python", bg: "bg-blue-50 text-blue-700 border-blue-200" },
+  { label: "C++", bg: "bg-purple-50 text-purple-700 border-purple-200" },
+  { label: "React", bg: "bg-sky-50 text-sky-700 border-sky-200" },
+  { label: "Docker", bg: "bg-gray-100 text-gray-600 border-gray-200" },
 ];
 
 // ─── LeetCode Difficulty Split ────────────────────────────────────────────────
 const DIFFICULTIES = [
-  { label: "Easy",   count: 312, color: "bg-emerald-400", textColor: "text-emerald-600", pct: "37%"  },
-  { label: "Medium", count: 396, color: "bg-amber-400",   textColor: "text-amber-600",   pct: "47%"  },
-  { label: "Hard",   count: 132, color: "bg-red-400",     textColor: "text-red-600",      pct: "16%"  },
+  {
+    label: "Easy",
+    count: 312,
+    color: "bg-emerald-400",
+    textColor: "text-emerald-600",
+    pct: "37%",
+  },
+  {
+    label: "Medium",
+    count: 396,
+    color: "bg-amber-400",
+    textColor: "text-amber-600",
+    pct: "47%",
+  },
+  {
+    label: "Hard",
+    count: 132,
+    color: "bg-red-400",
+    textColor: "text-red-600",
+    pct: "16%",
+  },
 ];
 
 // ─── Main Component ───────────────────────────────────────────────────────────
@@ -115,7 +169,6 @@ export default function HeroSection() {
       {/* Right — Student Score Card */}
       <div className="md:w-1/2 w-full">
         <div className="bg-white border border-gray-200 p-6 shadow-technical relative">
-
           {/* ── Header ── */}
           <div className="flex justify-between items-start mb-5">
             <div className="flex items-center gap-3">
@@ -123,16 +176,24 @@ export default function HeroSection() {
                 <span className="font-bold text-xs uppercase">AM</span>
               </div>
               <div>
-                <p className="font-label-mono text-[10px] text-gray-400 uppercase">Top Talent Profile</p>
-                <h3 className="font-h3 text-[20px] leading-tight">Arjun Malhotra</h3>
+                <p className="font-label-mono text-[10px] text-gray-400 uppercase">
+                  Top Talent Profile
+                </p>
+                <h3 className="font-h3 text-[20px] leading-tight">
+                  Arjun Malhotra
+                </h3>
                 <p className="font-label-mono text-[10px] text-secondary font-bold">
                   Class of 2025 • CSE • Sec 2 • Year 3
                 </p>
               </div>
             </div>
             <div className="bg-black text-white px-3 py-2 border-l-4 border-primary-container text-right">
-              <p className="font-label-mono text-[9px] opacity-60 uppercase mb-0.5">Unified Score</p>
-              <p className="font-score-display text-score-display text-primary-container leading-none">98.4</p>
+              <p className="font-label-mono text-[9px] opacity-60 uppercase mb-0.5">
+                Unified Score
+              </p>
+              <p className="font-score-display text-score-display text-primary-container leading-none">
+                98.4
+              </p>
               <p className="font-label-mono text-[9px] text-primary-container flex items-center gap-0.5 mt-0.5 justify-end">
                 <ChevronUp size={9} /> Rank #1
               </p>
@@ -142,15 +203,22 @@ export default function HeroSection() {
           {/* ── Quick Stats Row ── */}
           <div className="grid grid-cols-4 gap-2 mb-5">
             {[
-              { icon: Trophy,             val: "#1",    sub: "Dept Rank"     },
-              { icon: GitCommitHorizontal, val: "4.2k", sub: "Commits"       },
-              { icon: Code2,              val: "840",   sub: "LC Solved"     },
-              { icon: Star,               val: "4.8",   sub: "Avg Difficulty"},
+              { icon: Trophy, val: "#1", sub: "Dept Rank" },
+              { icon: GitCommitHorizontal, val: "4.2k", sub: "Commits" },
+              { icon: Code2, val: "840", sub: "LC Solved" },
+              { icon: Star, val: "4.8", sub: "Avg Difficulty" },
             ].map(({ icon: Icon, val, sub }) => (
-              <div key={sub} className="border border-gray-100 p-2.5 text-center">
+              <div
+                key={sub}
+                className="border border-gray-100 p-2.5 text-center"
+              >
                 <Icon size={14} className="text-primary mx-auto mb-1" />
-                <div className="font-h3 text-base font-bold leading-none">{val}</div>
-                <div className="font-label-mono text-[9px] text-gray-400 uppercase mt-0.5">{sub}</div>
+                <div className="font-h3 text-base font-bold leading-none">
+                  {val}
+                </div>
+                <div className="font-label-mono text-[9px] text-gray-400 uppercase mt-0.5">
+                  {sub}
+                </div>
               </div>
             ))}
           </div>
@@ -167,9 +235,13 @@ export default function HeroSection() {
                     {p.label}
                   </span>
                   <div className="flex-1 bg-gray-100 h-1.5 relative">
-                    <div className={`absolute inset-y-0 left-0 ${p.barW} ${p.barColor}`} />
+                    <div
+                      className={`absolute inset-y-0 left-0 ${p.barW} ${p.barColor}`}
+                    />
                   </div>
-                  <span className={`font-label-mono text-[10px] font-bold w-20 text-right ${p.color} flex-shrink-0`}>
+                  <span
+                    className={`font-label-mono text-[10px] font-bold w-20 text-right ${p.color} flex-shrink-0`}
+                  >
                     {p.value}
                   </span>
                   <span className="font-label-mono text-[9px] text-gray-400 w-24 text-right flex-shrink-0 hidden lg:block">
@@ -187,14 +259,20 @@ export default function HeroSection() {
             </p>
             <div className="flex gap-1 h-2 mb-2 w-full">
               {DIFFICULTIES.map((d) => (
-                <div key={d.label} className={`${d.color} h-full`} style={{ width: d.pct }} />
+                <div
+                  key={d.label}
+                  className={`${d.color} h-full`}
+                  style={{ width: d.pct }}
+                />
               ))}
             </div>
             <div className="flex gap-4">
               {DIFFICULTIES.map((d) => (
                 <div key={d.label} className="flex items-center gap-1.5">
                   <div className={`w-2 h-2 ${d.color} flex-shrink-0`} />
-                  <span className={`font-label-mono text-[10px] font-bold ${d.textColor}`}>
+                  <span
+                    className={`font-label-mono text-[10px] font-bold ${d.textColor}`}
+                  >
                     {d.label} {d.count}
                   </span>
                 </div>
@@ -221,12 +299,6 @@ export default function HeroSection() {
 
           {/* ── Heatmap ── */}
           <ActivityHeatmap />
-
-          {/* ── Live badge ── */}
-          <div className="absolute top-4 right-16 flex items-center gap-1.5">
-            <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-pulse" />
-            <span className="font-label-mono text-[9px] text-emerald-600 uppercase font-bold">Live</span>
-          </div>
         </div>
 
         {/* Card caption */}

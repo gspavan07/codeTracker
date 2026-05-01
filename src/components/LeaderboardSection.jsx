@@ -3,21 +3,21 @@ import { Search, Download, RefreshCw, UserRound, ChevronDown } from "lucide-reac
 
 // ─── Static Data ──────────────────────────────────────────────────────────────
 const ALL_STUDENTS = [
-  { rank: 1, initials: "PR", name: "Penumallu Rama Lokesh Reddy", rollNumber: "23A91A05I2", branch: "CSE",  year: 3, section: 2,  score: 5283 },
-  { rank: 2, initials: "SH", name: "Sri Hasini Sripada",          rollNumber: "25B21CS029", branch: "CSE",  year: 2, section: 1,  score: 4791 },
-  { rank: 3, initials: "SB", name: "Satya Bhargavi Talatam",      rollNumber: "23A91A05D0", branch: "CSE",  year: 3, section: 2,  score: 4467 },
-  { rank: 4, initials: "KS", name: "Kondapalli Sai Teja",         rollNumber: "24B11CS220", branch: "CSE",  year: 2, section: 9,  score: 4286 },
-  { rank: 5, initials: "RS", name: "Rokkam Surya Kiran",          rollNumber: "24B11CS381", branch: "CSE",  year: 2, section: 4,  score: 4171 },
-  { rank: 6, initials: "SP", name: "S.p.n. Siddardha",            rollNumber: "24B11AI374", branch: "AIML", year: 2, section: 3,  score: 4168 },
-  { rank: 7, initials: "KY", name: "Kedarisetti Yashwanth Kumar", rollNumber: "25B21CS031", branch: "CSE",  year: 2, section: 8,  score: 4148 },
-  { rank: 8, initials: "KG", name: "Kumari Gnaneswari",           rollNumber: "24B11CS190", branch: "CSE",  year: 2, section: 9,  score: 3929 },
-  { rank: 9, initials: "YM", name: "Yedla Mukhesh Kumar",         rollNumber: "22A91A1264", branch: "IT",   year: 4, section: 1,  score: 3718 },
-  { rank: 10, initials: "BP", name: "Bandaru Prabha Supriya",     rollNumber: "23A91A6106", branch: "AIML", year: 3, section: 1,  score: 3624 },
-  { rank: 11, initials: "NR", name: "Neduri Rajeswar Yadav",      rollNumber: "22A91A05E7", branch: "CSE",  year: 4, section: 3,  score: 3560 },
-  { rank: 12, initials: "AM", name: "Arjun Malhotra",             rollNumber: "23A91A0101", branch: "CSE",  year: 3, section: 5,  score: 3480 },
-  { rank: 13, initials: "SK", name: "Sanya Kapoor",               rollNumber: "24B11AI210", branch: "AIML", year: 2, section: 6,  score: 3210 },
-  { rank: 14, initials: "RV", name: "Rohan Verma",                rollNumber: "22A91A1500", branch: "IT",   year: 4, section: 2,  score: 3095 },
-  { rank: 15, initials: "DP", name: "Divya Patel",                rollNumber: "24B11CS305", branch: "CSE",  year: 2, section: 7,  score: 2987 },
+  { rank: 1,  initials: "VK", name: "Venkata Krishnarao Paladugu",   rollNumber: "OFZ2301", branch: "CSE",  year: 3, section: 2, score: 5283 },
+  { rank: 2,  initials: "LS", name: "Lakshmi Sowmya Tirumala",       rollNumber: "OFZ2302", branch: "CSE",  year: 2, section: 1, score: 4791 },
+  { rank: 3,  initials: "SK", name: "Srinivas Karthikeyan Nair",     rollNumber: "OFZ2303", branch: "CSE",  year: 3, section: 2, score: 4467 },
+  { rank: 4,  initials: "PA", name: "Pooja Anantharaman",            rollNumber: "OFZ2304", branch: "CSE",  year: 2, section: 9, score: 4286 },
+  { rank: 5,  initials: "RB", name: "Rahul Balakrishnan Menon",      rollNumber: "OFZ2305", branch: "CSE",  year: 2, section: 4, score: 4171 },
+  { rank: 6,  initials: "DS", name: "Divya Subramaniam",             rollNumber: "OFZ2306", branch: "AIML", year: 2, section: 3, score: 4168 },
+  { rank: 7,  initials: "NK", name: "Naveen Kumar Venkataramaiah",   rollNumber: "OFZ2307", branch: "CSE",  year: 2, section: 8, score: 4148 },
+  { rank: 8,  initials: "MS", name: "Meenakshi Sundaram Pillai",     rollNumber: "OFZ2308", branch: "CSE",  year: 2, section: 9, score: 3929 },
+  { rank: 9,  initials: "AC", name: "Anitha Chidambaram",            rollNumber: "OFZ2309", branch: "IT",   year: 4, section: 1, score: 3718 },
+  { rank: 10, initials: "GR", name: "Gopal Rao Kodali",              rollNumber: "OFZ2310", branch: "AIML", year: 3, section: 1, score: 3624 },
+  { rank: 11, initials: "SM", name: "Sowmya Muthukrishnan",          rollNumber: "OFZ2311", branch: "CSE",  year: 4, section: 3, score: 3560 },
+  { rank: 12, initials: "HP", name: "Hari Prasad Iyer",              rollNumber: "OFZ2312", branch: "CSE",  year: 3, section: 5, score: 3480 },
+  { rank: 13, initials: "KN", name: "Kavitha Narayanan",             rollNumber: "OFZ2313", branch: "AIML", year: 2, section: 6, score: 3210 },
+  { rank: 14, initials: "PR", name: "Praveen Raghavendra Sharma",    rollNumber: "OFZ2314", branch: "IT",   year: 4, section: 2, score: 3095 },
+  { rank: 15, initials: "VR", name: "Vijayalakshmi Ramamurthy",      rollNumber: "OFZ2315", branch: "CSE",  year: 2, section: 7, score: 2987 },
 ];
 
 const BRANCHES = ["All Branches", "CSE", "AIML", "IT"];

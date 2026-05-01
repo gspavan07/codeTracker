@@ -1,9 +1,9 @@
 const NAV_LINKS = [
-  { label: "Product", href: "#", active: true },
-  { label: "Features", href: "#features" },
-  { label: "Integrations", href: "#integrations" },
-  { label: "Rankings", href: "#leaderboard" },
-  { label: "Pricing", href: "#pricing" },
+  // { label: "Product", href: "#", active: true },
+  // { label: "Features", href: "#features" },
+  // { label: "Integrations", href: "#integrations" },
+  // { label: "Rankings", href: "#leaderboard" },
+  // { label: "Pricing", href: "#pricing" },
 ];
 
 export default function Navbar() {
@@ -30,9 +30,12 @@ export default function Navbar() {
             ))}
           </div>
         </div>
-        <button className="bg-primary-container text-black font-bold px-6 py-2 border border-black shadow-technical active:translate-x-1 active:translate-y-1 active:shadow-none transition-all uppercase text-sm font-label-mono">
+        <a
+          href="#contact"
+          className="bg-primary-container text-black font-bold px-6 py-2 border border-black shadow-technical active:translate-x-1 active:translate-y-1 active:shadow-none transition-all uppercase text-sm font-label-mono"
+        >
           Book a Demo
-        </button>
+        </a>
       </div>
     </nav>
   );

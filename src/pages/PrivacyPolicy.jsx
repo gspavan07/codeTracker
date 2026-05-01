@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, Shield, Eye, Database, Server, Lock, Mail } from "lucide-react";
 
@@ -124,6 +125,10 @@ const SECTIONS = [
 ];
 
 export default function PrivacyPolicy() {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <div className="min-h-screen">
       {/* Top Nav Bar */}

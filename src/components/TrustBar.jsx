@@ -1,4 +1,10 @@
-const PLATFORMS = ['GitHub', 'LeetCode', 'Codeforces', 'HackerRank', 'GeeksforGeeks']
+const PLATFORMS = [
+  "GitHub",
+  "LeetCode",
+  "CodeChef",
+  "HackerRank",
+  "GeeksforGeeks",
+];
 
 export default function TrustBar() {
   return (
@@ -16,5 +22,5 @@ export default function TrustBar() {
         </div>
       </div>
     </section>
-  )
+  );
 }

@@ -8,8 +8,8 @@ const FOOTER_LINKS = [
 
 export default function Footer() {
   return (
-    <footer className="bg-white border-t border-gray-200 py-12">
-      <div className="w-full py-12 px-6 flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto">
+    <footer className="bg-white border-t border-gray-200">
+      <div className="w-full py-6 px-6 flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto">
         <div className="mb-8 md:mb-0">
           <span className="text-lg font-bold text-black font-h3">
             CodeTracker
